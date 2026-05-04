@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxStore | Pro</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://googleapis.com" rel="stylesheet">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">LUX<span>STORE</span></div>
+        <nav>
+            <button id="btn-promo" class="btn-nav">Ver Oferta</button>
+        </nav>
+    </header>
+
+    <div id="banner" class="banner hidden">
+        🎁 ¡20% OFF con el código: LUX2024!
+    </div>
+
+    <main class="main-content">
+        <!-- Sección de Producto -->
+        <section class="product-container">
+            <article class="product-card">
+                <div class="product-image">
+                    <!-- URL de imagen muy estable -->
+                    <img src="https://unsplash.com" alt="Reloj Premium">
+                </div>
+                <div class="product-details">
+                    <h3>Reloj Classic Leather</h3>
+                    <p class="price">$120.00</p>
+                    <p class="description">Diseño minimalista con correa de cuero genuino.</p>
+                </div>
+            </article>
+        </section>
+
+        <!-- Sección de Formulario -->
+        <section class="form-section">
+            <div class="form-card">
+                <h2>Registro de Cliente</h2>
+                <p>Únete para beneficios exclusivos.</p>
+                <form id="registroForm">
+                    <div class="campo">
+                        <label for="nombre">Nombre Completo</label>
+                        <input type="text" id="nombre" placeholder="Ej: Juan Pérez">
+                        <span id="error-nombre" class="error-txt"></span>
+                    </div>
+
+                    <div class="campo">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="correo@ejemplo.com">
+                        <span id="error-email" class="error-txt"></span>
+                    </div>
+
+                    <div class="campo">
+                        <label for="pass">Contraseña</label>
+                        <input type="password" id="pass" placeholder="Mínimo 6 caracteres">
+                        <span id="error-pass" class="error-txt"></span>
+                    </div>
+
+                    <div class="campo">
+                        <label for="edad">Edad</label>
+                        <input type="number" id="edad" placeholder="Mínimo 18">
+                        <span id="error-edad" class="error-txt"></span>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Crear mi cuenta</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2024 LuxStore. Diseño Responsivo Adaptable.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
